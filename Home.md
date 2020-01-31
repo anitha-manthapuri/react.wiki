@@ -19,3 +19,25 @@ As you read briefly in Getting Started, you can specify Git configuration settin
 $ git config --global user.name "anitha-manthapuri"
 $ git config --global user.email anitha.manthapuri@gmail.com
 ```
+
+# Generating a new SSH key
+
+1. Open Git Bash.
+
+Paste the text below, substituting in your GitHub email address.
+```
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+This creates a new ssh key, using the provided email as a label.
+```
+
+1. Generating public/private rsa key pair.
+```
+When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
+```
+
+1. Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]
+```
+At the prompt, type a secure passphrase. For more information, see "Working with SSH key passphrases".
+Enter passphrase (empty for no passphrase): [Type a passphrase]
+Enter same passphrase again: [Type passphrase again]
+```
