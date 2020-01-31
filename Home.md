@@ -51,22 +51,25 @@ If your SSH key file has a different name than the example code, modify the file
 ```
 $ clip < ~/.ssh/id_rsa.pub
 # Copies the contents of the id_rsa.pub file to your clipboard
+```
 Tip: If clip isn't working, you can locate the hidden .ssh folder, open the file in your favorite text editor, and copy it to your clipboard.
 
-In the upper-right corner of any page, click your profile photo, then click Settings.
+2. In the upper-right corner of any page, click your profile photo, then click Settings.
 
-Settings icon in the user bar
+3. Settings icon in the user bar
 In the user settings sidebar, click SSH and GPG keys.
 
-Authentication keys
+4. Authentication keys
 Click New SSH key or Add SSH key.
 
-SSH Key button
+5. SSH Key button
 In the "Title" field, add a descriptive label for the new key. For example, if you're using a personal Mac, you might call this key "Personal MacBook Air".
 
-Paste your key into the "Key" field.
+6. Paste your key into the "Key" field.
 
 The key field
 Click Add SSH key.
 
-The Add key button
+7.The Add key button 
+
+https://help.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account
