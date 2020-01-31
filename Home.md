@@ -42,3 +42,31 @@ Enter passphrase (empty for no passphrase): [Type a passphrase]
 Enter same passphrase again: [Type passphrase again]
 ```
 https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key
+
+# Adding a new SSH key to your GitHub account
+
+1. Copy the SSH key to your clipboard.
+
+If your SSH key file has a different name than the example code, modify the filename to match your current setup. When copying your key, don't add any newlines or whitespace.
+```
+$ clip < ~/.ssh/id_rsa.pub
+# Copies the contents of the id_rsa.pub file to your clipboard
+Tip: If clip isn't working, you can locate the hidden .ssh folder, open the file in your favorite text editor, and copy it to your clipboard.
+
+In the upper-right corner of any page, click your profile photo, then click Settings.
+
+Settings icon in the user bar
+In the user settings sidebar, click SSH and GPG keys.
+
+Authentication keys
+Click New SSH key or Add SSH key.
+
+SSH Key button
+In the "Title" field, add a descriptive label for the new key. For example, if you're using a personal Mac, you might call this key "Personal MacBook Air".
+
+Paste your key into the "Key" field.
+
+The key field
+Click Add SSH key.
+
+The Add key button
